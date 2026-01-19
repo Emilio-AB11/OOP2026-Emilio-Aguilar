@@ -1,7 +1,7 @@
-package edu.emilio.aguilar.actividad.Actividad1.Process;
+package edu.emilio.aguilar.actividad.actividad1.process;
 
-import edu.emilio.aguilar.actividad.Actividad1.Data.Precios;
-import edu.emilio.aguilar.actividad.Actividad1.Data.Vehiculo;
+import edu.emilio.aguilar.actividad.actividad1.data.Precios;
+import edu.emilio.aguilar.actividad.actividad1.data.Vehiculo;
 
 public class Ticket {
     private final String cliente;

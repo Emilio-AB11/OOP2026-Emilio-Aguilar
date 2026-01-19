@@ -1,9 +1,9 @@
-package edu.emilio.aguilar.actividad.Actividad1.Ui;
+package edu.emilio.aguilar.actividad.actividad1.ui;
 
-import edu.emilio.aguilar.actividad.Actividad1.Data.Precios;
-import edu.emilio.aguilar.actividad.Actividad1.Data.Vehiculo;
-import edu.emilio.aguilar.actividad.Actividad1.Process.ShopManager;
-import edu.emilio.aguilar.actividad.Actividad1.Process.Ticket;
+import edu.emilio.aguilar.actividad.actividad1.data.Precios;
+import edu.emilio.aguilar.actividad.actividad1.data.Vehiculo;
+import edu.emilio.aguilar.actividad.actividad1.process.ShopManager;
+import edu.emilio.aguilar.actividad.actividad1.process.Ticket;
 
 import java.util.List;
 import java.util.Map;
@@ -12,11 +12,11 @@ import java.util.Scanner;
 
 
 
-public class cli {
+public class Cli {
     private final ShopManager manager;
     private final Scanner sc = new Scanner(System.in);
 
-    public cli(ShopManager manager) {
+    public Cli(ShopManager manager) {
         this.manager = manager;
     }
 

@@ -1,7 +1,7 @@
-package edu.emilio.aguilar.actividad.Actividad1.Process;
+package edu.emilio.aguilar.actividad.actividad1.process;
 
-import edu.emilio.aguilar.actividad.Actividad1.Data.CatalogoVehiculos;
-import edu.emilio.aguilar.actividad.Actividad1.Data.Vehiculo;
+import edu.emilio.aguilar.actividad.actividad1.data.CatalogoVehiculos;
+import edu.emilio.aguilar.actividad.actividad1.data.Vehiculo;
 
 import java.util.ArrayList;
 import java.util.List;

@@ -1,11 +1,11 @@
-package edu.emilio.aguilar.actividad.Actividad1.Ui;
+package edu.emilio.aguilar.actividad.actividad1.ui;
 
-import edu.emilio.aguilar.actividad.Actividad1.Process.ShopManager;
+import edu.emilio.aguilar.actividad.actividad1.process.ShopManager;
 
 public class Main {
         public static void main(String[] args) {
             ShopManager manager = new ShopManager();
-            cli interfaz = new cli(manager);
+            Cli interfaz = new Cli(manager);
             interfaz.start();
         }
 }

@@ -1,4 +1,4 @@
-package edu.emilio.aguilar.actividad.Actividad1.Data;
+package edu.emilio.aguilar.actividad.actividad1.data;
 
 public class Vehiculo {
     private final String modelo;
