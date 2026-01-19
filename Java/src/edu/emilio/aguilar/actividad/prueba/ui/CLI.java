@@ -1,6 +1,6 @@
-package edu.emilio.aguilar.actividad1.ui;
+package edu.emilio.aguilar.actividad.prueba.ui;
 
-import edu.emilio.aguilar.actividad1.process.Switch;
+import edu.emilio.aguilar.actividad.prueba.process.Switch;
 
 public class CLI {
     public static void start(){

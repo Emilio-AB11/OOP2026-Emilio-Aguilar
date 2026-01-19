@@ -1,4 +1,4 @@
-package edu.emilio.aguilar.actividad1.process;
+package edu.emilio.aguilar.actividad.prueba.process;
 
 public class Switch {
 
